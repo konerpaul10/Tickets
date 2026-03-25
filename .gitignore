@@ -1,0 +1,88 @@
+# ============================================
+# .gitignore para osTicket v1.18.3
+# ============================================
+
+# ============================================
+# ARCHIVOS DE CONFIGURACIÓN (CONTRASEÑAS)
+# ============================================
+include/ost-config.php
+include/settings/
+*.config.php
+.env
+.env.local
+.env.production
+
+# ============================================
+# ARCHIVOS DE USUARIOS (UPLOADS)
+# ============================================
+upload/
+upload/*
+!upload/.htaccess
+attachments/
+cache/
+logs/
+log/
+
+# ============================================
+# ARCHIVOS DE SISTEMA
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.#*
+
+# ============================================
+# BACKUPS Y EXPORTACIONES
+# ============================================
+*.sql
+*.sql.gz
+*.sql.bz2
+*.tar
+*.tar.gz
+*.zip
+backups/
+backup/
+
+# ============================================
+# IDE Y EDITORES
+# ============================================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.phpintel/
+
+# ============================================
+# COMPOSER Y NODE
+# ============================================
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# ============================================
+# ARCHIVOS TEMPORALES
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ============================================
+# SESSIONES
+# ============================================
+sessions/
+sess_*
+
+# ============================================
+# NOTAS IMPORTANTES
+# ============================================
+# Después de clonar, debes:
+# 1. Copiar ost-config.php desde tu backup
+# 2. Crear la base de datos
+# 3. Importar el SQL de la BD
+# 4. Configurar permisos (chmod/chown)
+# ============================================

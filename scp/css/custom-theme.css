@@ -1,0 +1,348 @@
+/* =============================================
+   TEMA PERSONALIZADO - AZUL MARINO TECNOLÓGICO
+   Panel de Administración osTicket (SCP)
+   ============================================= */
+
+body, html {
+    background: linear-gradient(135deg, #e8f0f8 0%, #d5e1ed 100%) !important;
+}
+
+#header {
+    background: linear-gradient(135deg, #4299e1 0%, #2b6cb0 100%) !important;
+    border-left: 1px solid #2b6cb0 !important;
+    border-right: 1px solid #2b6cb0 !important;
+    box-shadow: 0 4px 15px rgba(44, 82, 130, 0.4) !important;
+}
+
+#header a {
+    color: #bee3f8 !important;
+}
+
+/* =============================================
+   BARRA DE BIENVENIDA (Welcome, Admin Panel, Profile, Salir)
+   ============================================= */
+
+#info {
+    background: linear-gradient(90deg, #ffffff 0%, #f0f4f8 100%) !important;
+    padding: 8px 15px !important;
+    border-radius: 6px;
+    border: 1px solid #cbd5e0 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+    color: #2d3748 !important;
+}
+
+#info strong {
+    color: #1a365d !important;
+    font-weight: 700 !important;
+    text-shadow: none !important;
+}
+
+#info a {
+    color: #2b6cb0 !important;
+    font-weight: 600 !important;
+    padding: 4px 8px !important;
+    border-radius: 4px;
+    transition: all 0.3s ease !important;
+}
+
+#info a:hover {
+    background: linear-gradient(90deg, #2b6cb0 0%, #4299e1 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 6px rgba(44, 82, 130, 0.4) !important;
+    text-decoration: none !important;
+}
+
+#nav {
+    background: linear-gradient(180deg, #2b6cb0 0%, #2c5282 100%) !important;
+    border-top: 1px solid #4299e1 !important;
+    border-bottom: 1px solid #1a365d !important;
+    box-shadow: 0 2px 8px rgba(44, 82, 130, 0.5) !important;
+}
+
+#nav .active,
+#nav .inactive {
+    color: #e2e8f0 !important;
+    border-color: transparent !important;
+    transition: all 0.3s ease;
+}
+
+#nav .inactive a {
+    color: #e2e8f0 !important;
+}
+
+#nav .active a {
+    color: #ffffff !important;
+    font-weight: bold !important;
+    text-shadow: 0 0 10px rgba(144, 205, 244, 0.5) !important;
+}
+
+#nav li.active,
+#nav li.inactive:hover {
+    background: linear-gradient(180deg, #4299e1 0%, #2b6cb0 100%) !important;
+    box-shadow: 0 0 15px rgba(66, 153, 225, 0.6) !important;
+    border-color: #63b3ed !important;
+    transform: translateY(-1px);
+}
+
+#nav li.inactive:hover {
+    background: linear-gradient(180deg, #3182ce 0%, #2c5282 100%) !important;
+}
+
+/* Dropdown - solo colores, funcionalidad del original */
+#nav li.inactive>ul {
+    width: 230px !important;
+    background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%) !important;
+    border: 1px solid #4299e1 !important;
+    border-radius: 0 0 8px 8px !important;
+    left: -1px !important;
+    padding: 5px 0 !important;
+    margin: 0 !important;
+}
+
+/* Asegurar que el dropdown de Help Desk/Solicitudes tenga el mismo estilo */
+#nav li.inactive ul li a {
+    color: #90cdf4 !important;
+    font-weight: 500 !important;
+    padding: 8px 10px 8px 34px !important;
+    border-radius: 4px !important;
+    transition: all 0.3s ease !important;
+}
+
+#nav li.inactive ul li a:hover {
+    color: #ffffff !important;
+    background: linear-gradient(90deg, rgba(66, 153, 225, 0.4) 0%, rgba(66, 153, 225, 0.1) 100%) !important;
+    box-shadow: inset 0 0 5px rgba(66, 153, 225, 0.3) !important;
+}
+
+/* Iconos dentro del dropdown */
+#nav li.inactive ul li a i {
+    color: #90cdf4 !important;
+    margin-right: 8px !important;
+}
+
+#nav li.inactive ul li a:hover i {
+    color: #ffffff !important;
+}
+
+/* Sub-menú - SIN MODIFICAR (estilo original) */
+
+/* =============================================
+   SUB-MENÚ (Abiertos, Mis Tickets, Cerrados, Buscar, Nuevo Ticket)
+   Solo hover elegante - sin cambiar apariencia base
+   ============================================= */
+
+#sub_nav a:hover {
+    background: linear-gradient(180deg, rgba(66, 153, 225, 0.3) 0%, rgba(44, 82, 130, 0.2) 100%) !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    box-shadow: 0 2px 6px rgba(44, 82, 130, 0.3) !important;
+    transition: all 0.3s ease !important;
+}
+
+#sub_nav a.active:hover {
+    background: linear-gradient(180deg, rgba(66, 153, 225, 0.5) 0%, rgba(44, 82, 130, 0.4) 100%) !important;
+    box-shadow: 0 3px 10px rgba(44, 82, 130, 0.5) !important;
+}
+
+/* =============================================
+   BOTONES DE ELIMINAR/BASURERO - COLOR ROJO
+   ============================================= */
+
+/* Botón de eliminar - acciones masivas y listas */
+a[data-name="delete"],
+a[href*="delete"],
+input[type="submit"][name="delete"],
+button[name="delete"],
+.btn.danger,
+.action-button.danger,
+li.danger a,
+#confirm-form input[type="submit"],
+a.red.button,
+a#tickets-delete,
+input[type="submit"].red.button,
+#delete input[type="submit"] {
+    background: linear-gradient(180deg, #fc8181 0%, #e53e3e 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid #c53030 !important;
+    text-shadow: none !important;
+    transition: all 0.3s ease !important;
+}
+
+a[data-name="delete"]:hover,
+a[href*="delete"]:hover,
+input[type="submit"][name="delete"]:hover,
+button[name="delete"]:hover,
+.btn.danger:hover,
+.action-button.danger:hover,
+li.danger a:hover,
+#confirm-form input[type="submit"]:hover,
+a.red.button:hover,
+a#tickets-delete:hover,
+input[type="submit"].red.button:hover,
+#delete input[type="submit"]:hover {
+    background: linear-gradient(180deg, #f56565 0%, #c53030 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 10px rgba(229, 62, 62, 0.5) !important;
+    text-decoration: none !important;
+}
+
+/* Iconos de basurero dentro de enlaces de eliminar */
+a[data-name="delete"] i,
+a[href*="delete"] i,
+i.icon-trash,
+li.danger a i {
+    color: #ffffff !important;
+}
+
+a[data-name="delete"]:hover i,
+a[href*="delete"]:hover i,
+a[data-name="delete"] i.icon-trash,
+a[href*="delete"] i.icon-trash,
+li.danger a:hover i {
+    color: #ffffff !important;
+}
+
+/* Botón de eliminar en listas (.row-item) */
+.row-item .delete {
+    background: linear-gradient(180deg, #fc8181 0%, #e53e3e 100%) !important;
+    border-left: 1px solid #c53030 !important;
+    color: #ffffff !important;
+    transition: all 0.3s ease !important;
+}
+
+.row-item .delete:hover {
+    background: linear-gradient(180deg, #f56565 0%, #c53030 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 8px rgba(229, 62, 62, 0.5) !important;
+}
+
+#breadcrumbs {
+    background: linear-gradient(90deg, #ebf8ff 0%, #e2e8f0 100%) !important;
+    border-left: 3px solid #2b6cb0 !important;
+    border-radius: 4px;
+}
+
+#breadcrumbs a {
+    color: #2c5282 !important;
+}
+
+.content {
+    background: #ffffff !important;
+    border: 1px solid #c5d9ec !important;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(44, 82, 130, 0.15) !important;
+}
+
+h1, h2, h3, h4 {
+    color: #1a365d !important;
+    text-shadow: 0 0 5px rgba(44, 82, 130, 0.2) !important;
+}
+
+input[type="submit"],
+input[type="button"],
+button,
+.action-button {
+    background: linear-gradient(180deg, #2b6cb0 0%, #1a365d 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid #1a365d !important;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(44, 82, 130, 0.3) !important;
+}
+
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover,
+.action-button:hover {
+    background: linear-gradient(180deg, #4299e1 0%, #2b6cb0 100%) !important;
+    box-shadow: 0 0 12px rgba(66, 153, 225, 0.5) !important;
+    transform: translateY(-2px) !important;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    border: 1px solid #a0c4e8 !important;
+    border-radius: 4px;
+    background: #f8fbff !important;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #2b6cb0 !important;
+    box-shadow: 0 0 8px rgba(44, 82, 130, 0.3) !important;
+    background: #ffffff !important;
+}
+
+table.listing thead tr {
+    background: linear-gradient(180deg, #2b6cb0 0%, #1a365d 100%) !important;
+    color: #ffffff !important;
+}
+
+table.listing tbody tr:nth-child(even) {
+    background: #f8fbff !important;
+}
+
+table.listing tbody tr:hover {
+    background: #ebf8ff !important;
+}
+
+.dashboard-card,
+.stats-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%) !important;
+    border: 1px solid #c5d9ec !important;
+    border-left: 4px solid #2b6cb0 !important;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(44, 82, 130, 0.15) !important;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover,
+.stats-card:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 6px 20px rgba(44, 82, 130, 0.25) !important;
+}
+
+#msg_notice {
+    background: linear-gradient(90deg, #c6f6d5 0%, #9ae6b4 100%) !important;
+    border-color: #48bb78 !important;
+    color: #22543d !important;
+}
+
+#msg_warning {
+    background: linear-gradient(90deg, #feebc8 0%, #fbd38d 100%) !important;
+    border-color: #ed8936 !important;
+    color: #744210 !important;
+}
+
+#msg_error {
+    background: linear-gradient(90deg, #fed7d7 0%, #feb2b2 100%) !important;
+    border-color: #f56565 !important;
+    color: #742a2a !important;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #2b6cb0 0%, #1a365d 100%);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #4299e1 0%, #2b6cb0 100%);
+}
